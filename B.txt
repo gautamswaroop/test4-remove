@@ -1,0 +1,2 @@
+HashMap works internally using Hash Table.
+HashMap<Character, Integer> hm = new HahsMap<>();
